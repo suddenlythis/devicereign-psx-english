@@ -1,0 +1,13 @@
+Devicereign (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+f6a6b6c200b3e193e6abd580884f4331bbd147c3  Devicereign-EN-v1.0.zip
+
+Files inside the zip
+0373a5dd50eaaad57f7651c3deccfa7231ccfee0  Devicereign-EN-v1.0.xdelta
+
+Your original files
+8a1bb5cc4cdfe7edfbdaed58deebe1d61fdff7e4  Devicereign (Japan) (Track 1).bin
+
+After patching
+51871bc060b4d88bbef2adc41338be2327f2ccc2  Devicereign (English) (Track 1).bin
