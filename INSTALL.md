@@ -1,4 +1,4 @@
-# Installing Devicereign, the English translation (v1.0)
+# Installing Devicereign, the English translation (v1.0.1)
 
 The download contains only the changes to the game's files, not the game. You need your own copy of
 **Devicereign (Japan)** (SLPS-01889), the Redump version.
@@ -20,7 +20,7 @@ The download contains only the changes to the game's files, not the game. You ne
 
 | File | What it is |
 |---|---|
-| `Devicereign-EN-v1.0.xdelta` | The patch |
+| `Devicereign-EN-v1.0.1.xdelta` | The patch |
 | `Devicereign (English).cue` | Goes next to the patched file |
 | `README.txt` | The release notes, with these steps |
 
@@ -29,21 +29,21 @@ The download contains only the changes to the game's files, not the game. You ne
 ### With Delta Patcher
 
 1. Original file = your `Devicereign (Japan) (Track 1).bin`
-2. XDelta patch = `Devicereign-EN-v1.0.xdelta`
+2. XDelta patch = `Devicereign-EN-v1.0.1.xdelta`
 3. Tick "Backup original file" in the settings, then Apply patch.
 4. Rename the patched file to `Devicereign (English) (Track 1).bin`.
 
 ### With the command line
 
 ```
-xdelta3 -d -s "Devicereign (Japan) (Track 1).bin" "Devicereign-EN-v1.0.xdelta" "Devicereign (English) (Track 1).bin"
+xdelta3 -d -s "Devicereign (Japan) (Track 1).bin" "Devicereign-EN-v1.0.1.xdelta" "Devicereign (English) (Track 1).bin"
 ```
 
 To check the result, the patched file must be:
 
 | File | Size | SHA-1 |
 |---|---|---|
-| `Devicereign (English) (Track 1).bin` | 697,876,032 bytes | `51871bc060b4d88bbef2adc41338be2327f2ccc2` |
+| `Devicereign (English) (Track 1).bin` | 697,876,032 bytes | `ede024a77345e187f9656c040ccd76b57a76c016` |
 
 ## After patching
 

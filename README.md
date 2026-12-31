@@ -1,4 +1,4 @@
-# Devicereign (PS1) English translation v1.0
+# Devicereign (PS1) English translation v1.0.1
 
 An unofficial fan translation patch for **Devicereign** (Devicereign / デバイスレイン).
 It contains only the changes to the game's files, not the game. You need your own copy of
@@ -8,7 +8,7 @@ Devicereign is an adventure game with tactical battles from Starlight Marry, pub
 
 Tokyo, 1999. Toya Kumono is an ordinary high-school student who spends his days goofing off with his friend Seishiro. Then their classmate Kasumi Einhart, the daughter of a scientist who died in unclear circumstances, becomes the target of DICE, the giant company that built the Augments. Weapons made from historical relics, the Augments are at the heart of a secret war, and Toya and his friends are pulled into it.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/devicereign-psx-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/devicereign-psx-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -17,7 +17,7 @@ Tokyo, 1999. Toya Kumono is an ordinary high-school student who spends his days 
 
 ## Progress
 
-Version 1.0: the whole game in English, from the ten chapters and the ending to the menus, the Opus catalogue, the pictures with text and subtitles for the movies.
+Version 1.0.1: the whole game in English, from the ten chapters and the ending to the menus, the Opus catalogue, the pictures with text and subtitles for the movies.
 
 | Area | Status | Details |
 |---|---|---|
@@ -113,6 +113,7 @@ If you find a problem, please open an issue and say where in the game it happene
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-12-31 | Battle fix. The battles kept their dialogue triggers at fixed positions, so with the longer English text the lines shown when a unit is defeated or escapes were cut or skipped, and the chapter 7 factory battle hung at its end. All 41 battle scripts are repaired. No change to the text or to saves. |
 | v1.0 | 2026-12-24 | First release. The whole game in English, with subtitles for the movies. |
 
 ---
